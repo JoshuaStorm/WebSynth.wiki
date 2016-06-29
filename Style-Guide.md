@@ -30,7 +30,7 @@ Function names should be `camelCase` except in the case of `ConstructorsLikeThis
 
 Both variable and function names should be descriptive but succinct.
 
-Open parenthesis should directly follows the function name.
+Open parenthesis should directly follow the function name.
 
 `thisIsMyFunction(thisIsMyArgument, thisIsAnotherArgument)`
 
