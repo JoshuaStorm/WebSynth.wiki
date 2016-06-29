@@ -1,4 +1,3 @@
-# Style Guide
 All new contributors should read the style guide. All pull requests will be reviewed (including those from the repo owner) and correct style will be required for a merge to master. We do not intend this to be used as a way to exclude users from contributing (we love contributors!), but to keep a clean and consistent code base.
 
 Alright, so let's jump right in.
