@@ -21,6 +21,19 @@ We prefer multi-line comments to to be a succession of `//`s instead of using th
     // This is my multiline comment, I only used it because I ran out of space
     // on one comment line
 
+
+### Variable and function names
+
+Variables should be `camelCase` except in the case of `CONSTANTS_LIKE_THIS_ONE`
+
+Function names should be `camelCase` except in the case of `ConstructorsLikeThisOne`
+
+Both variable and function names should be descriptive but succinct.
+
+Open parenthesis should directly follows the function name.
+
+`thisIsMyFunction(thisIsMyArgument, thisIsAnotherArgument)`
+
 ### Loops and statements
 
 `for`, `while`, and `if` should all be followed by a space before the parenthesis.
@@ -31,7 +44,7 @@ We prefer multi-line comments to to be a succession of `//`s instead of using th
 
 When possible, we prefer using `for...in` loops over `for (var i = 0; i < length; i++)`.
 
-Furthermore, since in Javascript the variable 'in' the iterable in a `for...in` in Javascript is just an index, we prefer to name them in such a way
+Furthermore, since in Javascript the variable 'in' the iterable in a `for...in` is just an index, we prefer to name as such.
 
 `for (var keysIndex in keyboardKeys)` NOT `for (var key = 0; key < keyboardKeys.length; key++)` (or any similar style)
 
@@ -48,6 +61,15 @@ Always use curly braces for loops and statements, regardless if they are a one-l
 ### Quotes
 
 In JavaScript files, use single quotes (`'`). In HTML files, uses double quotes (`"`).
+
+
+### Semicolons
+
+In JavaScript, semicolons are optional. We choose to use them. End of a line should be indicated by a semicolon, `;`
+
+### Line length
+
+A single line should not exceed 80 characters in most cases. A single line should never exceed 100 characters.
 
 ### End of file
 
