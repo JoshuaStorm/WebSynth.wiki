@@ -69,7 +69,7 @@ In JavaScript, semicolons are optional. We choose to use them. End of a line sho
 
 ### Line length
 
-A single line should not exceed 80 characters in most cases. A single line should never exceed 100 characters.
+A single line should not exceed 85 characters in most cases. A single line should never exceed 100 characters.
 
 ### End of file
 
