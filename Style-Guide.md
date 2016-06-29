@@ -6,7 +6,7 @@ Alright, so let's jump right in.
 
 Unsure what style to use? Follow the style of similar code already in the code base.
 
-Unsure what style to use and your style case seems to be some corner case not covered by previous code in the code base and isn't covered in this style guide? Use your best judgment. If your code style does not follow the guidelines, the person reviewing your pull request should point you in the right direction.
+Unsure what style to use and your style case seems to be some corner case not covered by previous code in the code base? It also isn't covered in this style guide? Use your best judgment. If your code style does not follow the guidelines, the person reviewing your pull request should point you in the right direction.
 
 ### Comments
 
