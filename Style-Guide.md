@@ -28,6 +28,8 @@ Variables should be `camelCase` except in the case of `CONSTANTS_LIKE_THIS_ONE`
 
 Function names should be `camelCase` except in the case of `ConstructorsLikeThisOne`
 
+If function `foo` is dependent on function `bar`, `bar` should be defined before `foo` (assuming they're in the same file).
+
 Both variable and function names should be descriptive but succinct.
 
 Open parenthesis should directly follow the function name.
@@ -42,11 +44,10 @@ Open parenthesis should directly follow the function name.
 
 `if (i % 2 === 0)`
 
-When possible, we prefer using `for...in` loops over `for (var i = 0; i < length; i++)`.
+Know that `for...in` is enumeration of properties _in arbitrary order_.
 
-Furthermore, since in Javascript the variable 'in' the iterable in a `for...in` is just an index, we prefer to name as such.
+Since, in Javascript, the variable 'in' the iterable in a `for...in` is just an index, we prefer to name as such.
 
-`for (var keysIndex in keyboardKeys)` NOT `for (var key = 0; key < keyboardKeys.length; key++)` (or any similar style)
 
 ### Curly braces
 
