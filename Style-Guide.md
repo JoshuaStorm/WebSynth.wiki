@@ -14,7 +14,7 @@ Comments should be followed by a space and begun with a capital letter.
 
 `// This is my comment`
 
-In general, comments should be used to explain _why_ something is done, not how. Your code tells us how it is done.
+In general, comments should be used to explain _why_ something is done, not how. Your code tells us how it is done. _However_, not all 'how' comments are bad. A short comment to briefly explain a code paragraph can go a long way in a new reader parsing a codebase, just don't overdo it.
 
 We prefer multi-line comments to to be a succession of `//`s instead of using the `/*` and `*/` syntax.
 
