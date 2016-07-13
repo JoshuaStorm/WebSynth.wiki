@@ -21,6 +21,15 @@ We prefer multi-line comments to to be a succession of `//`s instead of using th
     // This is my multiline comment, I only used it because I ran out of space
     // on one comment line
 
+Constructors and instance methods should have full API documentation comments. See this UnisonOscillator constructor example: 
+
+```
+// Constructor
+// Creates unison oscillator object that's amplitude follows the envelope and is connected to the filter
+// @param {string} wavetype - The waveform type for this unison oscillator
+// @param {p5.Env} envelope - The envelope the oscillator's amplitude will be mapped to
+// @param {p5.Filter} filter - The filter the source will go through
+```
 
 ### Variable and function names
 
@@ -35,6 +44,8 @@ Both variable and function names should be descriptive but succinct.
 Open parenthesis should directly follow the function name.
 
 `thisIsMyFunction(thisIsMyArgument, thisIsAnotherArgument)`
+
+Private variable and function names should begin with an underscore, `_`
 
 ### Loops and statements
 
