@@ -123,3 +123,4 @@ Which comes to synthesizer architecture. We slightly hit on this in the LFO sect
 * http://aivprm.blogspot.com/2012/10/week-3-digital-signal-processing.html
 * http://synthesizeracademy.com/harmonics/
 * http://beausievers.com/synth/synthbasics/
+* http://www.audiomulch.com/
