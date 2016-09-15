@@ -10,7 +10,7 @@ A pendulum swinging between two points in space is oscillating between its two e
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/350px-Waveforms.svg.png)
 
-Each of these waveshapes has different `harmonic content` which you learn all about, but for now just know they each sound different.
+Each of these waveshapes has different `harmonic content` which you can learn all about, but for now just know they each sound different.
 
 ## Fundamentals and Harmonics 
 
