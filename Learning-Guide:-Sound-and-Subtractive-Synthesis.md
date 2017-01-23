@@ -4,7 +4,7 @@ This page is meant to get you a "working understanding" of synthesis concepts an
 
 # Oscillators
 
-An oscillator is something that moves between two points in a periodic fashion. In our environment, oscillators simple `oscillate` betweeen two signal points (usually -1 to 1, sometimes 0 to 1, sometimes -0.5 to 0.5, etc).
+An oscillator is something that moves between two points in a periodic fashion. In our environment, oscillators simply `oscillate` betweeen two signal points (usually -1 to 1, sometimes 0 to 1, sometimes -0.5 to 0.5, etc).
 
 A pendulum swinging between two points in space is oscillating between its two extremes. A `sine oscillator` in p5.js is oscillating between two extremes of its output signal, -1 to 1. However, oscillators are defined by more than just their end points, they also have `waveshape`. Below are the four classical waveshapes.
 
